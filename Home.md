@@ -27,7 +27,7 @@ Your project id can be found when clicking on your project name at the top navig
 
 # Configuring your environment and database setup
 
-1. Clone our course repository using
+1. In your home directory, clone our course repository using
 `git clone https://github.com/neuroailab/cs375.git`
 2. Download assignment1 from our course github using  
 `git pull`  
@@ -41,12 +41,14 @@ with your favorite text editor. dbpath specifies where your database will be sto
 
 # Running your first model with tfutils:
 1. Open the tfutils example script  
-`assignment1/train_imagenet.py`  
+`~/cs375/2017/assignment1/train_imagenet.py`  
 with your favorite text editor.
 2. Finish all coding questions.
 3. Run  
 `python train_imagenet.py`  
-within the assignment1 folder.
+within the  
+`~/cs375/2017/assignment1`  
+folder.
 4. Done! AlexNet should be training on ImageNet once everything has been completed successfully.
 
 # Setup to visualize your results in jupyer notebook:
@@ -62,6 +64,6 @@ and then
 4. Launch your juypter notebook with  
 `jupyter notebook&`.  
 5. Copy the provided example jupyter notebook into notebooks.
-`cp assignment1/cs375-assignment-1.ipynb ~/notebooks/cs375-assignment-1.ipynb`
+`cp ~/cs375/2017/assignment1/cs375-assignment-1.ipynb ~/notebooks/cs375-assignment-1.ipynb`
 6. In your internet browser go to <EXTERNAL_IP>:10101 and open the provided jupyter notebook. You can find your EXTERNAL_IP next to the instance name under Compute Engine in Google cloud computing.
 7. Done! You can now edit the example jupyter notebook and complete the assignments.
