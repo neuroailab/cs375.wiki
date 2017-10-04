@@ -36,7 +36,7 @@ Your project id can be found when clicking on your project name at the top navig
 with your favorite text editor. dbpath specifies where your database will be stored, logpath where mongodb will store it’s log file, and port the port through which you will be able to connect to the database. The port is set to 24444 which you should remember as you might need it later. Please do not modify the mongodb.conf as it is configured to launch a database that includes pretrained AlexNet model weights. 
 4. To launch the mongodb database in the background execute  
 `sudo mongod --config=/mongodb/mongodb.conf --quiet&`.  
-5. Done!
+5. Done! MongoDB should be running and be ready to accept your inputs.
 
 # Running your first model with tfutils:
 1. Open the tfutils example script  
