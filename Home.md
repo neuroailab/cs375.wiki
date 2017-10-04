@@ -22,7 +22,7 @@ To guarantee fairness, we will assign the same initial amount of google cloud cr
 3. Click on Compute Engine in the side navigation bar, select your preconfigured instance and press Start at the top of the page to launch it. Wait until your instance is launched before trying to connect to it.
 4. Connect to your machine using  
 `gcloud compute ssh --zone=us-west1-b --project=<YOUR-PROJECT-ID> <YOUR-INSTANCE-NAME>`.  
-Your project id can be found when clicking on your project name at the top navigation bar and should be something like “cs-375-group-x". Your instance name can be found after opening the Compute Engine window by selecting Compute Engine from the side navigation bar.
+<YOUR-PROJECT-ID> can be found when clicking on your project name at the top navigation bar and should be something like “cs-375-group-x". <YOUR-INSTANCE-NAME> can be found after opening the Compute Engine window by selecting Compute Engine from the side navigation bar and should be something like "instance-1".
 5. Congrats you are now connected to your machine!
 
 # Configuring your environment and database setup
