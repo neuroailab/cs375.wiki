@@ -63,7 +63,7 @@ and then
 `cd notebooks`.  
 4. Launch your juypter notebook with  
 `jupyter notebook&`.  
-5. Copy the provided example jupyter notebook into notebooks.  
+5. Copy the provided example jupyter notebook into notebooks:  
 `cp ~/cs375/2017/assignment1/cs375-assignment-1.ipynb ~/notebooks/cs375-assignment-1.ipynb`
 6. In your internet browser go to <EXTERNAL_IP>:10101 and open the provided jupyter notebook. You can find your EXTERNAL_IP next to the instance name under Compute Engine in Google cloud computing.
 7. Done! You can now edit the example jupyter notebook and complete the assignments.
