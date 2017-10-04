@@ -27,14 +27,16 @@ Your project id can be found when clicking on your project name at the top navig
 
 # Configuring your environment and database setup
 
-1. Download assignment1 from our course website using  
-`wget http://cs375.stanford.edu/assignment1.zip`  and unzip it.
-2. To setup your mongodb have a look at the provided example  
-`assignment1/mongodb/mongodb.conf`  
-with your favorite text editor. Please configure dbpath, logpath, and port to your desired configuration. dbpath specifies where your database will be stored, logpath where mongodb will store it’s log file, and port the port through which you will be able to connect to the database. Remember the port you choose as you will need it later.
-3. To launch the mongodb database in the background execute  
-`sudo mongod —config=/etc/mongodb/mongodb.conf —quiet&`.  
-4. Done!
+1. Clone our course repository using
+`git clone https://github.com/neuroailab/cs375.git`
+2. Download assignment1 from our course github using  
+`git pull` from the course repository if you have already cloned the repository before the assignment was published.
+3. To setup your mongodb have a look at the provided example  
+`/mongodb/mongodb.conf`  
+with your favorite text editor. dbpath specifies where your database will be stored, logpath where mongodb will store it’s log file, and port the port through which you will be able to connect to the database. The port is set to 24444 which you should remember as you might need it later. Please do not modify the mongodb.conf as it is configured to launch a database that includes pretrained AlexNet model weights. 
+4. To launch the mongodb database in the background execute  
+`sudo mongod --config=/mongodb/mongodb.conf --quiet&`.  
+5. Done!
 
 # Running your first model with tfutils:
 1. Open the tfutils example script  
@@ -44,12 +46,14 @@ with your favorite text editor.
 3. Run  
 `python train_imagenet.py`  
 within the assignment1 folder.
+4. Done! AlexNet should be training on ImageNet once everything has been completed successfully.
 
 # Setup to visualize your results in jupyer notebook:
 1. Execute  
 `jupyter notebook --generate-config`.  
-2. Copy the provided jupyter configuration file  
-`cp assignment1/jupyter_notebook_config.py ~/.jupyter/jupyter_notebook_config.py`.
+2. Copy the provided jupyter configuration file on the image into your home directory
+`cp /jupyter/jupyter_notebook_config.py ~/.jupyter/jupyter_notebook_config.py`.  
+This configuration file configures jupyter to launch a notebook at port 10101.
 3. In your home directory execute  
 `mkdir notebooks`  
 and then  
@@ -59,4 +63,4 @@ and then
 5. Copy the provided example jupyter notebook into notebooks.
 `cp assignment1/cs375-assignment-1.ipynb ~/notebooks/cs375-assignment-1.ipynb`
 6. In your internet browser go to <EXTERNAL_IP>:10101 and open the provided jupyter notebook. You can find your EXTERNAL_IP next to the instance name under Compute Engine in Google cloud computing.
-7. Done! You can now edit the example jupyter notebook.
+7. Done! You can now edit the example jupyter notebook and complete the assignments.
