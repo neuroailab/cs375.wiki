@@ -30,7 +30,8 @@ Your project id can be found when clicking on your project name at the top navig
 1. Clone our course repository using
 `git clone https://github.com/neuroailab/cs375.git`
 2. Download assignment1 from our course github using  
-`git pull` from the course repository if you have already cloned the repository before the assignment was published.
+`git pull`  
+from the course repository if you have already cloned the repository before the assignment was published.
 3. To setup your mongodb have a look at the provided example  
 `/mongodb/mongodb.conf`  
 with your favorite text editor. dbpath specifies where your database will be stored, logpath where mongodb will store it’s log file, and port the port through which you will be able to connect to the database. The port is set to 24444 which you should remember as you might need it later. Please do not modify the mongodb.conf as it is configured to launch a database that includes pretrained AlexNet model weights. 
