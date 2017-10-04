@@ -46,9 +46,7 @@ with your favorite text editor.
 2. Finish all coding questions.
 3. Run  
 `python train_imagenet.py`  
-within the  
-`~/cs375/2017/assignment1`  
-folder.
+within the `~/cs375/2017/assignment1` folder.
 4. Done! AlexNet should be training on ImageNet once everything has been completed successfully.
 
 # Setup to visualize your results in jupyer notebook:
@@ -65,5 +63,5 @@ and then
 `jupyter notebook&`.  
 5. Copy the provided example jupyter notebook into notebooks:  
 `cp ~/cs375/2017/assignment1/cs375-assignment-1.ipynb ~/notebooks/cs375-assignment-1.ipynb`
-6. In your internet browser go to <EXTERNAL_IP>:10101 and open the provided jupyter notebook. You can find your EXTERNAL_IP next to the instance name under Compute Engine in Google cloud computing.
+6. In your internet browser go to `<EXTERNAL_IP>:10101` and open the provided jupyter notebook. You can find your `EXTERNAL_IP` next to the instance name under Compute Engine in Google cloud computing.
 7. Done! You can now edit the example jupyter notebook and complete the assignments.
