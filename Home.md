@@ -1,6 +1,6 @@
 # Welcome to the cs375 wiki!
 
-Welcome to a brief introduction into Google Cloud Computing and how to setup your environment for tfutils. This tutorial will cover the basics needed to work on Google Cloud computing instances. This tutorial assumes you have cloned this repository and all referenced paths are relative to the root directory of this repository.
+Welcome to a brief introduction into Google Cloud Computing and how to setup your environment for tfutils. This tutorial will cover the basics needed to work on Google Cloud computing instances. This tutorial assumes you have cloned this repository and all referenced relative paths are relative to the root directory of this repository.
 
 # Before we begin
 
